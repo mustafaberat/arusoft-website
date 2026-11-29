@@ -19,7 +19,9 @@ export default function GamePrivacy({ slug }) {
         <main className={styles.main}>
           <p className={styles.kicker}>ARU SOFT</p>
           <h1 className={styles.title}>{game.name}</h1>
-          <p className={styles.updated}>Privacy policy · 22 October 2026</p>
+          <p className={styles.updated}>
+            Privacy policy · {game.updated ?? "22 October 2026"}
+          </p>
           <section className={styles.section}>
             {game.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
