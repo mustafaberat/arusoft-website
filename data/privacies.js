@@ -4,10 +4,11 @@ export const privacyGames = [
     name: "Nerde Buluşsak",
     updated: "29 November 2026",
     summary:
-      "Names and chosen places are sent to our server to find a meeting point. No account and no ads.",
+      "Names and chosen places are kept in a private log to see which areas are used. No account, no ads, and the log is not sold.",
     paragraphs: [
       "Nerde Buluşsak does not require an account and does not show ads.",
-      "You enter up to five starting places in Istanbul and, if you want, a name for each person. The app sends those names, the places you pick, and their coordinates to our server at nerde-bulussak.vercel.app. We use that only to calculate travel times and a meeting point for that request. We do not keep a database of your trips or names.",
+      "You enter up to five starting places in Istanbul and, if you want, a name for each person. The app sends those names, the places you pick, and their coordinates to our server at nerde-bulussak.vercel.app. We use them to calculate travel times and a meeting point.",
+      "We also keep a private log of those names, places, and coordinates. The log stays in our database and is used only to see which parts of the city are used. We do not sell it, we do not use it for advertising, and we do not show it to other people.",
       "To estimate driving time with live traffic, our server sends the start and end coordinates of a driving leg to TomTom. If TomTom is unavailable, it sends the same coordinates to Google. Your name is not included in those requests.",
       "The server may keep your IP address in memory for a short time so one device cannot send too many requests. That memory is not a lasting record.",
       "When you tap Open in Maps, your phone opens Apple Maps or Google Maps with the start and the meeting point. Those apps handle that under their own policies.",
