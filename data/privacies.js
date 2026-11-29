@@ -1,5 +1,20 @@
 export const privacyGames = [
   {
+    slug: "nerde-bulussak",
+    name: "Nerde Buluşsak",
+    updated: "29 November 2026",
+    summary:
+      "Names and chosen places are sent to our server to find a meeting point. No account and no ads.",
+    paragraphs: [
+      "Nerde Buluşsak does not require an account and does not show ads.",
+      "You enter up to five starting places in Istanbul and, if you want, a name for each person. The app sends those names, the places you pick, and their coordinates to our server at nerde-bulussak.vercel.app. We use that only to calculate travel times and a meeting point for that request. We do not keep a database of your trips or names.",
+      "To estimate driving time with live traffic, our server sends the start and end coordinates of a driving leg to TomTom. If TomTom is unavailable, it sends the same coordinates to Google. Your name is not included in those requests.",
+      "The server may keep your IP address in memory for a short time so one device cannot send too many requests. That memory is not a lasting record.",
+      "When you tap Open in Maps, your phone opens Apple Maps or Google Maps with the start and the meeting point. Those apps handle that under their own policies.",
+      "The app does not read your GPS, contacts, photos, or microphone. The coordinates are the places you choose from the list.",
+    ],
+  },
+  {
     slug: "hue-hunt",
     name: "Hue Hunt",
     summary: "Optional scoreboard nickname and level. Settings stay on the phone.",
