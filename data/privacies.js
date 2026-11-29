@@ -16,6 +16,25 @@ export const privacyGames = [
     ],
   },
   {
+    slug: "sebat",
+    name: "Sebat",
+    updated: "29 November 2026",
+    summary:
+      "No account, no ads, no payments. Tokens, history, and settings stay on your phone. Google Group emails are never shared.",
+    paragraphs: [
+      "Sebat does not require an account, does not show ads, and has no purchases or payments. Tokens are a counter inside the app. They have no money value and cannot be bought or sold.",
+      "Sebat helps developers meet Google Play's closed-test rule. You try other developers' apps, keep them installed for 14 days, and earn tokens to add your own app.",
+      "In this version, your tokens, token history, the apps you tried or added, your feedback notes, and your settings (language, theme, vibration, alerts) stay on your device. They are not sent to ARU SOFT.",
+      "For each app on your test list, Sebat asks Android whether that one app is installed, whether Google Play installed it, and when it was first installed. This is how Sebat sees that you kept the app for 14 days. Sebat looks up only the apps on your list. It does not collect or store a list of your installed apps, and it does not read your location, contacts, photos, or microphone.",
+      "When you tap a link to the Google Group, a Play opt-in page, or a Google Play page, your phone opens that page in a browser view. Google handles it under its own policy.",
+      "If you join our shared Google Group, ARU SOFT can see the email address of the Google account you joined with. Other members cannot see it. We keep these email addresses only to run the Group. We never sell them, give them to anyone, publish them, or use them for ads.",
+      "A later version will add an online service so testers can find each other's apps. Before it starts, the app name and Google Play link you add will be stored with Google Firebase and shown to other Sebat users, and Firebase Analytics may count screens and button taps. We will update this page and the app before any of that is turned on.",
+      "If paid plans are added later, Google Play will process the payment and we will update this page first.",
+      "Sebat is for developers and testers. It is not directed at children under 13.",
+      "To remove everything Sebat keeps on your device, clear the app's data or uninstall it. To leave the Google Group, use Google Groups. To ask about data we hold about you, or to have it deleted, email us.",
+    ],
+  },
+  {
     slug: "hue-hunt",
     name: "Hue Hunt",
     summary: "Optional scoreboard nickname and level. Settings stay on the phone.",
