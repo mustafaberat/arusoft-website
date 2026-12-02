@@ -618,3 +618,12 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Games not yet on Google Play: shown without a link */
+.soon {
+  cursor: default;
+}
+
+.card.soon span {
+  color: #6b727c;
+}

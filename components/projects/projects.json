@@ -55,6 +55,36 @@
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/yakitla.png",
       "url": "https://play.google.com/store/apps/details?id=com.arusoft.yakitla"
+    },
+    {
+      "title": "Flag Scratcher",
+      "description": "Scratch the silver foil and name the flag before it's fully revealed.",
+      "descriptionTr": "Gümüş folyoyu kazı, bayrağı tamamen açılmadan tahmin et.",
+      "technologies": ["Android", "Flutter"],
+      "image": "/things-imgs/flag-scratcher.png",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.flagscratcher",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
+    },
+    {
+      "title": "Perfect Stack",
+      "description": "Tap to drop each block and stack a tower as high as you can.",
+      "descriptionTr": "Blokları tam üst üste bırak, kuleyi olabildiğince yükselt.",
+      "technologies": ["Android", "Flutter"],
+      "image": "/things-imgs/perfect-stack.png",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.perfectstack",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
+    },
+    {
+      "title": "Blur Reveal",
+      "description": "A blurry picture slowly sharpens. Name it before the clock runs out.",
+      "descriptionTr": "Bulanık resim yavaşça netleşir. Süre bitmeden ne olduğunu bul.",
+      "technologies": ["Android", "Flutter"],
+      "image": "/things-imgs/blur-reveal.png",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.blurreveal",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     }
   ],
   "webDevelopment": [

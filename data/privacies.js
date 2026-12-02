@@ -69,6 +69,57 @@ export const privacyGames = [
       "Reaction Rivals does not ask for your location, contacts, photos, microphone, or identity.",
     ],
   },
+  {
+    slug: "flagscratcher",
+    name: "Flag Scratcher",
+    updated: "2 December 2026",
+    summary:
+      "No account, no ads, no purchases. Progress and settings stay on the phone. Anonymous Google Firebase Analytics counts screens and rounds.",
+    paragraphs: [
+      "Flag Scratcher does not require an account, does not show ads, and has no purchases.",
+      "Your language, sound and vibration settings, your round history, and your scores stay on your device. They are not sent to ARU SOFT.",
+      "The game uses Google Firebase Analytics to see how the game is used. It records which screens are opened, which mode is started, and, when a round ends, the score, how much of the flag was revealed, the number of guesses, the outcome, and how long the round took. It also records when you change language, sound or vibration. The flag you scratch and the country names you type are not sent.",
+      "To tell devices apart, the game creates a random identifier on your device and attaches it to these analytics events. It is not linked to your name, email, or any account. Google may also process technical data such as device model and an app instance ID under its own policy. If the analytics service is not available, the game works the same without it.",
+      "When you tap the privacy policy link in Settings, your phone opens this page in a browser.",
+      "Flag Scratcher does not ask for your location, contacts, photos, or microphone.",
+      "To remove everything the game keeps on your device, clear the app's data or uninstall it. To ask about analytics data tied to your device, or to have it deleted, email us.",
+    ],
+  },
+  {
+    slug: "perfectstack",
+    name: "Perfect Stack",
+    updated: "2 December 2026",
+    summary:
+      "No account, no ads, no purchases. Best scores and settings stay on the phone. Anonymous Google Firebase Analytics counts screens and runs.",
+    paragraphs: [
+      "Perfect Stack does not require an account, does not show ads, and has no purchases.",
+      "Your best score, best height, daily best, games played, language, sound and vibration settings stay on your device. They are not sent to ARU SOFT.",
+      "The game uses Google Firebase Analytics to see how the game is used. It records when the app opens (with a count of how many times), which screens are opened, when a run starts, ends or is left, and, for each run, the score, tower height, number of perfect drops, and duration. It records which help is used, and when you change language, sound or vibration.",
+      "To tell devices apart, the game creates a random identifier on your device and attaches it to these analytics events. It is not linked to your name, email, or any account. Google may also process technical data such as device model and an app instance ID under its own policy. If the analytics service is not available, the game works the same without it.",
+      "When you tap the privacy policy link in Settings, your phone opens this page in a browser.",
+      "Perfect Stack does not ask for your location, contacts, photos, or microphone.",
+      "To remove everything the game keeps on your device, clear the app's data or uninstall it. To ask about analytics data tied to your device, or to have it deleted, email us.",
+    ],
+  },
+  {
+    slug: "blurreveal",
+    name: "Blur Reveal",
+    updated: "2 December 2026",
+    summary:
+      "No account, no ads, no purchases. Solo play stays on the phone. Friends mode sends your name, avatar and guesses to a game server. Anonymous Google Firebase Analytics counts screens and matches.",
+    paragraphs: [
+      "Blur Reveal does not require an account, does not show ads, and has no purchases.",
+      "In solo play, your language, sound and vibration settings, your player name, and your chosen avatar stay on your device. They are not sent to ARU SOFT.",
+      "Friends mode lets you play with other people in a room. To run the room, the game connects to a multiplayer relay server and sends the player name and avatar you chose, your app language, the room code, and the words you type as guesses. Other players in the same room can see your name, avatar, and score. Do not use your real name if you do not want others to see it.",
+      "The relay server keeps rooms only in its memory while they are in use. Waiting rooms are removed after 20 minutes and finished rooms after 2 minutes. The server software does not write names, guesses, or rooms to a database or file, and does not keep logs of them. Like any server on the internet, it can see your IP address while you are connected. It does not store it.",
+      "The server address is a setting in the app. If you change it to a server run by someone else, that server's owner decides how your data is handled, and this policy does not cover it.",
+      "The game uses Google Firebase Analytics to see how the game is used. It records when the app opens (with a count), which screens are opened, which mode is started, the score, duration and result of rounds and matches, when a match is left early, and when you change language, sound, vibration, or whether the server address is the default or custom. The server address itself, your name, and your guesses are not sent to analytics.",
+      "To tell devices apart, the game creates a random identifier on your device and attaches it to these analytics events. It is not linked to your name, email, or any account. Google may also process technical data such as device model and an app instance ID under its own policy. If the analytics service is not available, the game works the same without it.",
+      "When you tap the privacy policy link in Settings, your phone opens this page in a browser.",
+      "Blur Reveal does not ask for your location, contacts, photos, or microphone.",
+      "To remove everything the game keeps on your device, clear the app's data or uninstall it. To ask about analytics data tied to your device, or to have it deleted, email us.",
+    ],
+  },
 ];
 
 export function privacyGame(slug) {
