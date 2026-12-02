@@ -53,25 +53,40 @@ export default function HomeHero() {
           </a>
         )}
         <div className={styles.tiles}>
-          {games.map((game) => (
-            <a
-              key={game.title}
-              className={styles.tile}
-              href={game.url}
-              target="_blank"
-              rel="noopener"
-            >
-              <Image
-                className={WIDE.has(game.image) ? styles.wide : undefined}
-                src={game.image}
-                alt=""
-                width={120}
-                height={120}
-                sizes="80px"
-              />
-              <span>{game.title}</span>
-            </a>
-          ))}
+          {games.map((game) => {
+            const body = (
+              <>
+                <Image
+                  className={WIDE.has(game.image) ? styles.wide : undefined}
+                  src={game.image}
+                  alt=""
+                  width={120}
+                  height={120}
+                  sizes="80px"
+                />
+                <span>{game.title}</span>
+              </>
+            );
+            return game.comingSoon || !game.url ? (
+              <div
+                key={game.title}
+                className={`${styles.tile} ${styles.soon}`}
+                title="Coming soon"
+              >
+                {body}
+              </div>
+            ) : (
+              <a
+                key={game.title}
+                className={styles.tile}
+                href={game.url}
+                target="_blank"
+                rel="noopener"
+              >
+                {body}
+              </a>
+            );
+          })}
         </div>
       </div>
     </section>

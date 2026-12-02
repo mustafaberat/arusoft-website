@@ -62,7 +62,9 @@
       "descriptionTr": "Gümüş folyoyu kazı, bayrağı tamamen açılmadan tahmin et.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/flag-scratcher.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.flagscratcher"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.flagscratcher",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Perfect Stack",
@@ -70,7 +72,9 @@
       "descriptionTr": "Blokları tam üst üste bırak, kuleyi olabildiğince yükselt.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/perfect-stack.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.perfectstack"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.perfectstack",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Blur Reveal",
@@ -78,7 +82,9 @@
       "descriptionTr": "Bulanık resim yavaşça netleşir. Süre bitmeden ne olduğunu bul.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/blur-reveal.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.blurreveal"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.blurreveal",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     }
   ],
   "webDevelopment": [
