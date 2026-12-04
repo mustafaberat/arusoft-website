@@ -89,6 +89,14 @@
   ],
   "webDevelopment": [
     {
+      "title": "GVadeliHesaplayici",
+      "description": "Split a time-deposit across bank tiers for max daily net interest.",
+      "descriptionTr": "Vadeli tutarı kademelere dağıtıp günlük net faizi maksimize eder.",
+      "technologies": ["Python", "FastAPI", "Vercel"],
+      "image": "/things-imgs/gvadelihesaplayici.png",
+      "url": "https://gvadelihesaplayici.vercel.app/"
+    },
+    {
       "title": "Nerde Buluşsak",
       "description": "Find a fair meeting spot in Istanbul for up to five friends, using the real road network.",
       "descriptionTr": "İstanbul'da 5 kişiye kadar arkadaş için gerçek yol ağıyla en adil buluşma noktası.",
