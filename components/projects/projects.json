@@ -101,12 +101,13 @@
   ],
   "webDevelopment": [
     {
-      "title": "GVadeliHesaplayici",
+      "title": "Barem Vade",
       "description": "Split a time-deposit across bank tiers for max daily net interest.",
       "descriptionTr": "Vadeli tutarı kademelere dağıtıp günlük net faizi maksimize eder.",
       "technologies": ["Python", "FastAPI", "Vercel"],
-      "image": "/things-imgs/gvadelihesaplayici.png",
-      "url": "https://gvadelihesaplayici.vercel.app/"
+      "image": "/things-imgs/barem-vade.png",
+      "shot": "/things-imgs/barem-vade-shot.jpg",
+      "url": "https://barem-vade.vercel.app/"
     },
     {
       "title": "Nerde Buluşsak",
