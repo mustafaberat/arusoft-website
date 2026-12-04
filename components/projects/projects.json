@@ -14,7 +14,9 @@
       "descriptionTr": "Farklı olan tek rengi bul. Kısa bir algı bulmacası.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/hue-hunt.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.huehunt"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.huehunt",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "HueMind",
@@ -22,7 +24,9 @@
       "descriptionTr": "Rengi gör, çubuklarla karıştır. Ne kadar yaklaşabilirsin?",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/hue-mind.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.huematch"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.huematch",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Paper Hangman",
@@ -30,7 +34,9 @@
       "descriptionTr": "Defter kâğıdında klasik adam asmaca, sınırsız tur.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/paper-hangman.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.hangdaily"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.hangdaily",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Random Finger Picker",
@@ -38,7 +44,9 @@
       "descriptionTr": "Parmaklar ekrana, biri rastgele seçilir.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/random-finger-picker.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.randomfingerpicker"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.randomfingerpicker",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Reaction Rivals",
@@ -46,7 +54,9 @@
       "descriptionTr": "Tek telefonda iki kişilik refleks düellosu. İşareti bekle, ilk sen bas.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/reaction-rivals.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.reactionduel"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.reactionduel",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Yakıtla",
@@ -54,7 +64,9 @@
       "descriptionTr": "Türkiye akaryakıt fiyatlarını karşılaştır, yol maliyetini hesapla.",
       "technologies": ["Android", "Flutter"],
       "image": "/things-imgs/yakitla.png",
-      "url": "https://play.google.com/store/apps/details?id=com.arusoft.yakitla"
+      "playUrl": "https://play.google.com/store/apps/details?id=com.arusoft.yakitla",
+      "comingSoon": true,
+      "comingSoonLabel": { "tr": "Yakında", "en": "Coming soon" }
     },
     {
       "title": "Flag Scratcher",
