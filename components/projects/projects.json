@@ -5,7 +5,7 @@
       "description": "Two or one player click game",
       "descriptionTr": "Tek ya da iki kişilik hızlı tıklama düellosu.",
       "technologies": ["Android", "Flutter"],
-      "image": "/things-imgs/clickbattle.jpg",
+      "image": "/things-imgs/clickbattle.png",
       "url": "https://play.google.com/store/apps/details?id=com.arusoft.clickbattle"
     },
     {
