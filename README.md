@@ -12,6 +12,12 @@ Each mobile game is listed in `components/projects/projects.json` (section `mobi
 | Perfect Stack | "Perfect Stack" | `public/things-imgs/perfect-stack.png` | `mustafaberat/perfect-stack` |
 | Blur Reveal | "Blur Reveal" | `public/things-imgs/blur-reveal.png` | `mustafaberat/blur-reveal` |
 
-Card images are square (800x800), built from real app screenshots (home and gameplay screens of the game, over a blurred background); regenerate them in the same style. Until a game is published its entry has `"comingSoon": true` and the Play link sits in `playUrl` (no link is rendered, the card shows "Yakında"). When the game is live on Google Play, rename `playUrl` to `url` and remove `comingSoon` / `comingSoonLabel`.
+Card images are square (800×800) dual-phone PNGs: left = home/menu, right = gameplay, over a blurred gameplay background. Build or refresh them with:
+
+```bash
+python3 scripts/make_game_card.py --home home.png --play gameplay.png --out public/things-imgs/<slug>.png
+```
+
+Agent workflow lives in `.cursor/skills/arusoft-game-card/SKILL.md` — show a preview for approval before overwriting `public/things-imgs/`. Until a game is published its entry has `"comingSoon": true` and the Play link sits in `playUrl` (no link is rendered, the card shows "Yakında"). When the game is live on Google Play, rename `playUrl` to `url` and remove `comingSoon` / `comingSoonLabel`.
 
 Privacy pages (linked from each app's Settings) are `/privacy/flagscratcher`, `/privacy/perfectstack` and `/privacy/blurreveal`, defined in `data/privacies.js`. Update them if a game's data collection changes. Do the update on a feature branch and open a PR; never push straight to `main`.
