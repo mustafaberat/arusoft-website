@@ -102,8 +102,8 @@
   "webDevelopment": [
     {
       "title": "İlkonik",
-      "description": "Everybody’s İlkonik. Write your own ranked top 10 and see what others pick.",
-      "descriptionTr": "Herkes kendi ilk 10’unu yazar.",
+      "description": "Herkes kendi ilk 10’unu yazar",
+      "descriptionTr": "Herkes kendi ilk 10’unu yazar",
       "technologies": ["React", "Next.js"],
       "image": "/things-imgs/ilkonik-shot.jpg",
       "shot": "/things-imgs/ilkonik-shot.jpg",
