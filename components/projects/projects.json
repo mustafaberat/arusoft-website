@@ -101,6 +101,15 @@
   ],
   "webDevelopment": [
     {
+      "title": "Sahtekâr Sahne",
+      "description": "A party game with a secret word and one shared canvas. Find the imposter (Ebe) among you.",
+      "descriptionTr": "Gizli kelime ve ortak tuvalli parti oyunu. Aranızdaki Ebe'yi bulun.",
+      "technologies": ["React", "Next.js"],
+      "image": "/things-imgs/sahtekar-sahne-shot.jpg",
+      "shot": "/things-imgs/sahtekar-sahne-shot.jpg",
+      "url": "https://sahtekar-sahne.vercel.app"
+    },
+    {
       "title": "İlkonik",
       "description": "Herkes kendi ilk 10’unu yazar",
       "descriptionTr": "Herkes kendi ilk 10’unu yazar",
